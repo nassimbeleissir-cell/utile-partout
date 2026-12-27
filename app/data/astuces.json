@@ -1,0 +1,77 @@
+{
+  "projet": "Utile Partout",
+  "export_date": "2026-12-27",
+  "astuces": [
+    {
+      "id": "sms-arnaque-3-signes",
+      "titre": "SMS d’arnaque : les 3 signes à repérer",
+      "accroche": "Expéditeur bizarre, urgence, lien suspect : stop, vous vérifiez.",
+      "texte": "Si un SMS vous presse de cliquer, vous demande un paiement ou un code, ou vient d’un expéditeur que vous ne reconnaissez pas, ne cliquez pas et ne répondez pas. Allez vous-même sur le site officiel de l’organisme ou appelez son numéro habituel, jamais celui du message. Vous pouvez ensuite transférer le SMS au 33700, le service gratuit de signalement, puis bloquer l’expéditeur.",
+      "categorie": "Aide seniors et démarches",
+      "source_officielle": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/spam-telephonique",
+      "source_complementaire": "https://www.33700.fr/",
+      "date_verification": "2026-12-27"
+    },
+    {
+      "id": "courses-prix-au-kilo",
+      "titre": "Courses moins chères : le prix au kilo",
+      "accroche": "Comparez le prix au kilo, pas le prix du paquet.",
+      "texte": "Pour comparer deux produits, regardez le prix au kilo ou au litre écrit en petit sur l’étiquette, pas seulement le prix du paquet. Pensez aussi à regarder en bas des étagères, où se trouvent souvent les produits les moins chers. Avant de partir, faites une petite liste : vous éviterez les achats en double et les oublis.",
+      "categorie": "Courses moins chères",
+      "source_officielle": null,
+      "note": "Astuce de bon sens sans source officielle unique, aucun chiffre inventé.",
+      "date_verification": "2026-12-27"
+    },
+    {
+      "id": "agrandir-texte-iphone",
+      "titre": "Agrandir le texte sur votre iPhone",
+      "accroche": "Des lettres plus grandes dans WhatsApp et vos autres applications.",
+      "texte": "Sur iPhone, WhatsApp suit la taille du texte de votre téléphone : ouvrez Réglages, puis Luminosité et affichage, puis Taille du texte, et faites glisser le curseur vers la droite. Si ce n’est pas encore assez grand, allez dans Réglages, Accessibilité, Affichage et taille du texte, puis Grande police, et poussez le curseur. Ne donnez jamais votre code de téléphone à quelqu’un qui vous aide à faire ce réglage.",
+      "categorie": "Aide seniors et démarches",
+      "source_officielle": "https://faq.whatsapp.com/463979618911091?cms_platform=iphone&helpref=hc_fnav",
+      "source_complementaire": "https://support.apple.com/guide/iphone/make-text-easier-to-read-iph3c076905a/18.0/ios/18.0",
+      "date_verification": "2026-12-27",
+      "note": "Ancienne astuce WhatsApp renommée et corrigée : sur iPhone, le réglage se fait dans les Réglages du téléphone, pas dans WhatsApp."
+    },
+    {
+      "id": "verifier-numero-avant-rappeler",
+      "titre": "Vérifier un numéro avant de rappeler",
+      "accroche": "Un appel en absence d’un inconnu ? Ne rappelez pas tout de suite.",
+      "texte": "Si un numéro inconnu, étranger ou en 08 vous a appelé une seule fois sans laisser de message, ne rappelez pas : rappeler peut vous coûter cher. En cas de doute, vérifiez à qui appartient le numéro et son coût sur un annuaire inversé, comme infosva.org pour les numéros en 08. Vous pouvez signaler gratuitement le numéro au 33700, puis le bloquer dans votre téléphone.",
+      "categorie": "Aide seniors et démarches",
+      "source_officielle": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/spam-telephonique",
+      "source_complementaire": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34800",
+      "date_verification": "2026-12-27"
+    },
+    {
+      "id": "reconnaitre-vrai-courrier-officiel",
+      "titre": "Reconnaître un vrai courrier officiel",
+      "accroche": "Un logo officiel ne prouve rien : vérifiez avant de payer.",
+      "texte": "Un vrai courrier officiel indique le nom du service, son adresse et une référence de dossier, et ne vous demande jamais vos codes, votre mot de passe ou un paiement urgent par carte. Si un courrier ou un message vous presse de payer ou de cliquer, ne suivez pas ses coordonnées : tapez vous-même l’adresse du site officiel, qui se termine par .gouv.fr, ou appelez le numéro habituel de l’organisme. En cas de doute, montrez le courrier à un proche ou à votre CCAS avant de répondre.",
+      "categorie": "Aide seniors et démarches",
+      "source_officielle": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/demarches-administratives-faites-attention-aux-faux-sites",
+      "source_complementaire": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34800",
+      "date_verification": "2026-12-27"
+    },
+    {
+      "accroche": "Un meuble ou un matelas à jeter ? Ne le laissez pas sur le trottoir.",
+      "categorie": "Services publics",
+      "date_verification": "2026-12-27",
+      "id": "encombrants-decheteries-gratuit",
+      "source_complementaire": "https://clairefontaine-en-yvelines.fr/infos-pratiques.html",
+      "source_officielle": "https://www.service-public.gouv.fr/telecharger-pdf?path=aHR0cHM6Ly93d3cuc2VydmljZS1wdWJsaWMuZnIvcGFydGljdWxpZXJzL3Zvc2Ryb2l0cy9GMzE5NTQ=",
+      "texte": "Selon votre commune, vos encombrants (meuble, matelas, gros électroménager) sont collectés gratuitement sur rendez-vous ou à des dates fixes, ou à déposer en déchèterie, généralement gratuite pour les particuliers avec une pièce d'identité ou un justificatif de domicile. Ne les déposez jamais sur le trottoir hors du jour et de l'endroit autorisés : un dépôt sauvage peut vous coûter une amende. Vérifiez les jours, les objets acceptés et les justificatifs demandés sur le site de votre mairie ou de votre intercommunalité avant de sortir quoi que ce soit.",
+      "titre": "Encombrants et déchèteries : comment s'en débarrasser gratuitement"
+    },
+    {
+      "accroche": "Livres, films, ordinateurs, aide aux démarches : pensez à votre mairie.",
+      "categorie": "Services publics",
+      "date_verification": "2026-12-27",
+      "id": "mediatheques-services-gratuits-mairie",
+      "source_complementaire": "https://www.champignysurmarne.fr/sortir-et-decouvrir-champigny/culture/equipements-culturels/mediatheques",
+      "source_officielle": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/beneficier-daides-et-de-reductions-dimpots/france-services-les-services-publics-pres-de-chez-vous",
+      "texte": "Dans beaucoup de communes, l'inscription à la médiathèque est gratuite et vous permet d'emprunter livres et films, d'utiliser des ordinateurs et de profiter d'animations pour enfants et adultes, l'accès et la consultation sur place étant libres et gratuits. Votre mairie, votre CCAS ou un espace France Services peuvent aussi vous aider gratuitement dans vos démarches du quotidien (papiers, allocations, impôts, numérique). Les conditions varient selon la commune : vérifiez tarifs, pièces demandées et horaires sur le site de votre mairie avant de vous déplacer.",
+      "titre": "Médiathèques et services gratuits de votre mairie"
+    }
+  ]
+}
