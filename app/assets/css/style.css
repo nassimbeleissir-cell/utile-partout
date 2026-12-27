@@ -1,0 +1,17 @@
+/* Utile Partout — reste de l'ancienne feuille de style.
+   Consigne du Chantier 1 (Claude) : ne garder de l'ancien CSS que les règles
+   qui affichent ou cachent des blocs. Tout le style visuel vient de
+   theme-flairat.css, chargé juste après cette feuille. */
+
+/* Lien d'évitement : caché tant qu'il n'a pas le focus clavier */
+.skip{position:absolute;left:-9999px;top:0}
+.skip:focus{left:8px;top:8px}
+
+/* Attribut hidden (fiches et villes filtrées, bloc des résultats) */
+[hidden]{display:none!important}
+
+/* « Aucun résultat » : masqué par défaut, affiché par accueil.js (style.display) */
+.noresult{display:none}
+
+/* Pages fiche : pas d'illustration d'en-tête */
+body.fiche .hero-img{display:none}

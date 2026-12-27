@@ -1,0 +1,169 @@
+/* ==========================================================================
+   palette-claire.css — Utile Partout
+   Décision de Flai (27 décembre 2026) : pas les couleurs sombres de Flairat.
+   Palette claire, chaleureuse et universelle pour le thème par défaut :
+   fond crème très clair, texte anthracite, accent orange foncé (#c2410c).
+   Chargée APRÈS theme-flairat.css (Claude) pour n'en changer que les couleurs.
+   Le Mode senior de Claude n'est pas touché : toutes les règles sont limitées
+   à html:not(.mode-senior).
+   ========================================================================== */
+
+html:not(.mode-senior) {
+  color-scheme: light;
+  --bg: #fffaf5;
+  --bg2: #fff4ea;
+  --border: #ecd9c8;
+  --txt: #1f2937;
+  --mute: #4b5563;
+  --page: #fffaf5;
+  --ink: #1f2937;
+  --ink-strong: #111827;
+  --ink-soft: #4b5563;
+  --placeholder: #4b5563;
+  --link: #9a3412;
+  --tile: #ffffff;
+  --tile-line: #ecd9c8;
+  --chip: #ffffff;
+  --chip-line: #c2410c;
+  --field: #ffffff;
+  --field-line: #9a3412;
+  --focus: #9a3412;
+  --orange-fonce: #c2410c;
+  --orange-pale: #ffedd5;
+  background: #fffaf5;
+}
+
+/* Fond : crème uni, sans les lueurs sombres */
+html:not(.mode-senior) body::before { background: #fffaf5; animation: none; }
+
+/* En-tête */
+html:not(.mode-senior) .hero {
+  background: linear-gradient(160deg, #fff7ed, #ffedd5);
+  border-color: #f3d3b8;
+}
+html:not(.mode-senior) .hero::before { display: none; }
+html:not(.mode-senior) .brand,
+html:not(.mode-senior) .brand span {
+  background: none;
+  -webkit-text-fill-color: #9a3412;
+  color: #9a3412;
+}
+html:not(.mode-senior) .lead { color: #374151; }
+html:not(.mode-senior) .hero p { color: #374151; }
+
+/* Bouton Mode senior (avant activation) */
+html:not(.mode-senior) .senior-toggle {
+  border-color: #9a3412;
+  background: #ffffff;
+  color: #9a3412;
+}
+
+/* Boutons et pastilles */
+html:not(.mode-senior) :is(.city, .need):is(.on, [aria-pressed="true"], [aria-current], [aria-selected="true"]) {
+  background: #c2410c;
+  border-color: #c2410c;
+  color: #ffffff;
+  box-shadow: none;
+}
+html:not(.mode-senior) .cities-more {
+  border-color: #c2410c;
+  background: #fff7ed;
+  color: #9a3412;
+}
+html:not(.mode-senior) .call {
+  background: #c2410c;
+  border-color: #c2410c;
+  color: #ffffff;
+  box-shadow: none;
+}
+html:not(.mode-senior) .go {
+  background: #ffffff;
+  border: 2px solid #9a3412;
+  color: #9a3412;
+  box-shadow: none;
+}
+html:not(.mode-senior) .lieu-go {
+  background: #ffffff;
+  border: 2px solid #9a3412;
+  color: #9a3412;
+}
+
+/* Tuiles */
+html:not(.mode-senior) :is(.card, .fiche, .tip, .aide, .transp, .noresult, .coverage) {
+  background: #ffffff;
+  border-color: #ecd9c8;
+  box-shadow: 0 6px 18px -12px rgba(120, 53, 15, .35);
+}
+html:not(.mode-senior) .coverage { background: #fff7ed; }
+html:not(.mode-senior) .coverage :where(strong, b) { color: #9a3412; }
+html:not(.mode-senior) .tip { background: #fff7ed; }
+html:not(.mode-senior) .aide { background: #fff7ed; }
+html:not(.mode-senior) .transp { background: #fffaf5; border-color: #9a3412; color: #1f2937; }
+html:not(.mode-senior) .badge {
+  border-color: #f3d3b8;
+  background: #ffedd5;
+  color: #7c2d12;
+}
+html:not(.mode-senior) :is(.fiche-divergence-note, .divergence-note) {
+  border-color: #c2410c;
+  background: #fff7ed;
+  color: #1f2937;
+}
+html:not(.mode-senior) :is(.fiche-divergence-note, .divergence-note) :where(strong, b) { color: #9a3412; }
+html:not(.mode-senior) .lieux:where(ul, ol, div) > :where(li, div, p) {
+  border-color: #ecd9c8;
+  background: #fffaf5;
+}
+html:not(.mode-senior) .nophone-box {
+  border-color: #9a3412;
+  background: #fff7ed;
+  color: #1f2937;
+}
+html:not(.mode-senior) .nophone { color: #1f2937; }
+html:not(.mode-senior) select option { background: #ffffff; color: #1f2937; }
+
+/* Barre du bas */
+html:not(.mode-senior) .bottomnav {
+  background: rgba(255, 255, 255, .96);
+  border-color: #ecd9c8;
+  box-shadow: 0 8px 24px rgba(120, 53, 15, .18);
+}
+html:not(.mode-senior) .bottomnav :where(a, button) { color: #7c2d12; }
+html:not(.mode-senior) .bottomnav :where(a, button):is(.on, [aria-current]) {
+  background: #c2410c;
+  color: #ffffff;
+}
+html:not(.mode-senior) .footer-link { color: #9a3412; }
+html:not(.mode-senior) :focus-visible { outline-color: #9a3412; }
+
+/* Titres de groupe de villes placés dans la liste .cities : toute la largeur,
+   pour ne pas occuper une case de la grille (surtout en Mode senior). */
+.cities > .city-group-title { flex: 1 0 100%; width: 100%; grid-column: 1 / -1; margin: .6em 0 .2em; }
+
+/* Astuces : l'ancien CSS les mettait en ligne avec une petite image ; sans lui,
+   l'image prend toute la largeur et déborde de 5 px. Mise en page compacte. */
+a.tip { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--ink); }
+a.tip img { flex: 0 0 72px; width: 72px; height: 72px; object-fit: cover; border-radius: 16px; }
+a.tip > span { min-width: 0; }
+a.tip .sub { display: block; color: var(--ink-soft); }
+
+/* Suggestions de la recherche : alignées à gauche (le thème centre les liens) */
+.rg-liste .rg-lien { justify-content: flex-start; text-align: left; }
+.rg-liste .rg-txt { text-align: left; align-items: start; }
+
+/* Correctifs Mode senior : ne jamais couper un nom de ville en plein mot, et
+   dégager le bas / resserrer légèrement le haut pour voir « Chercher une ville » */
+html.mode-senior :is(.city, .need) {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
+html.mode-senior .cities {
+  grid-template-columns: 1fr;
+}
+html.mode-senior body {
+  padding-bottom: 120px;
+}
+html.mode-senior .hero {
+  padding-block: 16px;
+}

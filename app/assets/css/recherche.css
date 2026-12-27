@@ -1,0 +1,90 @@
+
+/* ==========================================================================
+   Recherche globale (ajout demandé par Flai le 27 décembre 2026).
+   Chargée AVANT theme-flairat.css : le thème de Claude reste en dernier.
+   ========================================================================== */
+
+.hero-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.recherche-ouvrir { flex: 0 0 auto; }
+.rg-loupe { width: 1.15em; height: 1.15em; flex: 0 0 auto; }
+
+.rg-panneau {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: max(12px, env(safe-area-inset-top, 0px)) 12px 12px;
+  background: rgba(5, 5, 7, .78);
+  overflow-y: auto;
+}
+.rg-panneau[hidden] { display: none !important; }
+html.rg-ouvert, html.rg-ouvert body { overflow: hidden; }
+
+.rg-boite {
+  width: 100%;
+  max-width: 640px;
+  margin-top: 8px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 22px;
+  background: #0e0f12;
+  color: #f4f6f7;
+}
+.rg-label { display: block; margin: 0 0 8px; font-weight: 700; color: #f4f6f7; }
+.rg-haut { display: flex; gap: 8px; align-items: stretch; }
+.rg-haut .rg-champ { flex: 1 1 auto; min-width: 0; width: auto; }
+.rg-fermer { flex: 0 0 auto; }
+.rg-etat { margin: 10px 0 6px; color: #c3ccd1; }
+.rg-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.rg-lien {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .05);
+  color: #f4f6f7;
+  text-decoration: none;
+}
+.rg-txt { display: grid; min-width: 0; }
+.rg-titre { font-weight: 700; overflow-wrap: anywhere; }
+.rg-detail { color: #c3ccd1; overflow-wrap: anywhere; }
+.rg-badge {
+  flex: 0 0 auto;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(95, 196, 196, .5);
+  background: rgba(63, 143, 144, .2);
+  color: #dff3f3;
+  font-weight: 700;
+}
+.rg-badge.rg-ville { border-color: rgba(255, 209, 131, .6); background: rgba(255, 209, 131, .14); color: #ffd183; }
+.rg-badge.rg-astuce { border-color: rgba(251, 152, 111, .6); background: rgba(242, 132, 71, .16); color: #ffd9c4; }
+.rg-badge.rg-service { border-color: rgba(255, 255, 255, .4); background: rgba(255, 255, 255, .08); color: #f4f6f7; }
+
+/* Mode senior : clair, 22 px et plus, gros boutons, aucun effet */
+.mode-senior .rg-panneau { background: rgba(17, 24, 39, .55); }
+.mode-senior .rg-boite { background: #fffaf5; color: #111827; border: 3px solid #111827; box-shadow: none; }
+.mode-senior .rg-label { color: #111827; }
+.mode-senior .rg-etat, .mode-senior .rg-detail { color: #111827; }
+.mode-senior .rg-lien { min-height: 64px; background: #ffffff; color: #111827; border: 2px solid #111827; }
+.mode-senior .rg-badge { background: #ffffff; color: #111827; border: 2px solid #111827; }
+.mode-senior .rg-fermer { min-height: 64px; }
+
+/* Palette claire (décision de Flai) : panneau clair, bouton Fermer lisible */
+html:not(.mode-senior) .rg-panneau { background: rgba(31, 41, 55, .45); }
+html:not(.mode-senior) .rg-boite { background: #fffaf5; color: #1f2937; border-color: #ecd9c8; }
+html:not(.mode-senior) .rg-label { color: #111827; }
+html:not(.mode-senior) .rg-etat, html:not(.mode-senior) .rg-detail { color: #4b5563; }
+html:not(.mode-senior) .rg-lien { background: #ffffff; color: #1f2937; border-color: #ecd9c8; }
+html:not(.mode-senior) .rg-fermer { background: #ffffff; color: #9a3412; border: 2px solid #9a3412; }
+html:not(.mode-senior) .rg-badge { background: #ffedd5; color: #7c2d12; border-color: #f3d3b8; }
+html:not(.mode-senior) .rg-badge.rg-ville { background: #c2410c; color: #ffffff; border-color: #c2410c; }
+html:not(.mode-senior) .rg-badge.rg-service { background: #ffffff; color: #7c2d12; border-color: #c2410c; }
+html:not(.mode-senior) .rg-badge.rg-astuce { background: #fff7ed; color: #7c2d12; border-color: #c2410c; }
+.rg-lien { justify-content: flex-start; text-align: left; }
+.rg-txt { text-align: left; }
